@@ -1,0 +1,1 @@
+{"version":1,"defects":[],"times":{"YourClassTest::testShorten0_basic":0.004,"YourClassTest::testShorten1_minimal":0,"YourClassTest::testShorten2_robust_invalidType":0.001,"YourClassTest::testShorten2_trimEllipsis":0,"YourClassTest::testShorten3_modes":0,"YourClassTest::testMultibyte":0.001,"YourClassTest::testNoChangeWhenShort":0}}
